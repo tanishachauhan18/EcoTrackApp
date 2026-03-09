@@ -1,0 +1,21 @@
+name: ecotrack_app
+description: EcoTrack – Daily Green Habit App using Flutter REST API
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0wqh q4666 ja
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: truefsafwf f
